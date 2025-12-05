@@ -1,0 +1,904 @@
+/* =====================================
+   RESET Y TIPOGRAFÍA FUTURISTA
+   ===================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700&family=Exo+2:wght@300;400;500;600&family=Rajdhani:wght@400;500;600;700&display=swap');
+
+body {
+    font-family: 'Rajdhani', sans-serif;
+    background: linear-gradient(135deg, #0a0e17 0%, #121828 100%);
+    color: #e0f7ff;
+    line-height: 1.6;
+    padding: 2rem 0;
+    min-height: 100vh;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 2rem;
+}
+
+h1, h2, h3, h4 {
+    font-family: 'Orbitron', monospace;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+}
+
+h1 {
+    text-align: center;
+    color: #00f3ff;
+    margin-bottom: 0.5rem;
+    font-size: 2.8rem;
+    text-shadow: 0 0 15px rgba(0, 243, 255, 0.5);
+    background: linear-gradient(90deg, #00f3ff, #0066ff, #9d4edd);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    position: relative;
+}
+
+h1::after {
+    content: '';
+    position: absolute;
+    bottom: -10px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 100px;
+    height: 3px;
+    background: linear-gradient(90deg, transparent, #00f3ff, transparent);
+    border-radius: 2px;
+}
+
+.subtitle {
+    text-align: center;
+    color: #88d3ff;
+    margin-bottom: 3rem;
+    font-size: 1.2rem;
+    font-weight: 300;
+    letter-spacing: 0.3px;
+    text-shadow: 0 0 10px rgba(136, 211, 255, 0.3);
+}
+
+h3 {
+    margin: 1.5rem 0 1rem 0;
+    color: #00ff87;
+    font-weight: 600;
+}
+
+code {
+    background: rgba(0, 243, 255, 0.1);
+    padding: 3px 8px;
+    border-radius: 4px;
+    font-size: 0.9em;
+    color: #00ff87;
+    font-family: 'Courier New', monospace;
+    border: 1px solid rgba(0, 243, 255, 0.2);
+}
+
+/* =====================================
+   SECCIONES DEMO FUTURISTAS
+   ===================================== */
+
+.demo-section {
+    background: rgba(16, 24, 39, 0.8);
+    padding: 2.5rem;
+    margin-bottom: 2.5rem;
+    border-radius: 16px;
+    border: 1px solid rgba(0, 243, 255, 0.15);
+    box-shadow: 
+        0 8px 32px rgba(0, 0, 0, 0.3),
+        0 0 0 1px rgba(0, 102, 255, 0.1),
+        inset 0 1px 0 rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    position: relative;
+    overflow: hidden;
+}
+
+.demo-section::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 3px;
+    background: linear-gradient(90deg, transparent, #00f3ff, #0066ff, transparent);
+}
+
+.demo-section h2 {
+    color: #00f3ff;
+    margin-bottom: 2rem;
+    font-size: 1.9rem;
+    text-shadow: 0 0 12px rgba(0, 243, 255, 0.3);
+    position: relative;
+    display: inline-block;
+}
+
+.demo-section h2::after {
+    content: '';
+    position: absolute;
+    bottom: -8px;
+    left: 0;
+    width: 60px;
+    height: 2px;
+    background: linear-gradient(90deg, #00f3ff, transparent);
+}
+
+/* =====================================
+   SECCIÓN 1: ESTILOS DE BORDER FUTURISTAS
+   ===================================== */
+
+.border-styles-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 2rem;
+}
+
+.border-box {
+    padding: 1.8rem;
+    background: rgba(30, 41, 59, 0.6);
+    border-radius: 8px;
+    text-align: center;
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    position: relative;
+    overflow: hidden;
+}
+
+.border-box::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(0, 243, 255, 0.1), transparent);
+    transition: left 0.6s ease;
+}
+
+.border-box:hover::before {
+    left: 100%;
+}
+
+.border-box:hover {
+    transform: translateY(-8px) scale(1.02);
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.4);
+}
+
+.border-box strong {
+    display: block;
+    margin-bottom: 0.8rem;
+    color: #e0f7ff;
+    font-size: 1.2rem;
+    font-weight: 600;
+    font-family: 'Orbitron', monospace;
+}
+
+.border-box p {
+    font-size: 0.9rem;
+    color: #88d3ff;
+    margin: 0.3rem 0;
+    font-family: 'Exo 2', sans-serif;
+    font-weight: 300;
+}
+
+/* ⭐ ESTILOS DE BORDER FUTURISTAS */
+.border-solid {
+    border: 3px solid #00f3ff;
+    box-shadow: 0 0 15px rgba(0, 243, 255, 0.2);
+}
+
+.border-dashed {
+    border: 3px dashed #00ff87;
+    box-shadow: 0 0 15px rgba(0, 255, 135, 0.2);
+}
+
+.border-dotted {
+    border: 3px dotted #ff2e63;
+    box-shadow: 0 0 15px rgba(255, 46, 99, 0.2);
+}
+
+.border-double {
+    border: 5px double #9d4edd;
+    box-shadow: 0 0 15px rgba(157, 78, 221, 0.2);
+}
+
+.border-groove {
+    border: 5px groove #0066ff;
+    box-shadow: 0 0 15px rgba(0, 102, 255, 0.2);
+}
+
+.border-ridge {
+    border: 5px ridge #00c9ff;
+    box-shadow: 0 0 15px rgba(0, 201, 255, 0.2);
+}
+
+.border-inset {
+    border: 5px inset #ff7e00;
+    box-shadow: 0 0 15px rgba(255, 126, 0, 0.2);
+}
+
+.border-outset {
+    border: 5px outset #ffcc00;
+    box-shadow: 0 0 15px rgba(255, 204, 0, 0.2);
+}
+
+/* =====================================
+   SECCIÓN 2: BORDES INDIVIDUALES FUTURISTAS
+   ===================================== */
+
+.individual-borders-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 2rem;
+}
+
+.border-top-only {
+    border-top: 5px solid #00f3ff;
+    box-shadow: 0 -5px 15px rgba(0, 243, 255, 0.2);
+}
+
+.border-bottom-only {
+    border-bottom: 5px solid #00ff87;
+    box-shadow: 0 5px 15px rgba(0, 255, 135, 0.2);
+}
+
+.border-left-only {
+    border-left: 5px solid #ff2e63;
+    box-shadow: -5px 0 15px rgba(255, 46, 99, 0.2);
+}
+
+.border-mixed {
+    border-top: 4px solid #0066ff;
+    border-bottom: 4px solid #ff2e63;
+    box-shadow: 0 -3px 10px rgba(0, 102, 255, 0.2), 
+                0 3px 10px rgba(255, 46, 99, 0.2);
+}
+
+/* =====================================
+   SECCIÓN 3: BORDER-RADIUS FUTURISTA
+   ===================================== */
+
+.radius-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 2rem;
+}
+
+.radius-box {
+    padding: 2rem;
+    background: linear-gradient(135deg, #0066ff 0%, #00c9ff 100%);
+    color: white;
+    text-align: center;
+    border: 2px solid rgba(255, 255, 255, 0.3);
+    transition: all 0.4s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+.radius-box::after {
+    content: '';
+    position: absolute;
+    top: -50%;
+    left: -50%;
+    width: 200%;
+    height: 200%;
+    background: rgba(255, 255, 255, 0.1);
+    transform: rotate(30deg);
+    transition: transform 0.6s ease;
+}
+
+.radius-box:hover::after {
+    transform: rotate(60deg);
+}
+
+.radius-box:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 25px rgba(0, 102, 255, 0.5);
+}
+
+.radius-box strong {
+    display: block;
+    margin-bottom: 0.8rem;
+    font-size: 1.2rem;
+    font-family: 'Orbitron', monospace;
+    position: relative;
+    z-index: 1;
+}
+
+.radius-box p {
+    position: relative;
+    z-index: 1;
+    font-family: 'Exo 2', sans-serif;
+    font-weight: 300;
+}
+
+/* ⭐ BORDER-RADIUS - Diferentes valores */
+.radius-small {
+    border-radius: 8px;
+}
+
+.radius-medium {
+    border-radius: 20px;
+}
+
+.radius-large {
+    border-radius: 40px;
+}
+
+.radius-pill {
+    border-radius: 999px;
+}
+
+/* =====================================
+   SECCIÓN 4: FORMAS FUTURISTAS
+   ===================================== */
+
+.shapes-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+    gap: 2.5rem;
+    margin-top: 1.5rem;
+}
+
+.shape-container {
+    text-align: center;
+    transition: transform 0.3s ease;
+}
+
+.shape-container:hover {
+    transform: translateY(-5px);
+}
+
+.shape-container p {
+    margin: 1.2rem 0 0.6rem 0;
+    font-weight: 600;
+    color: #00f3ff;
+    font-family: 'Orbitron', monospace;
+    font-size: 1.1rem;
+}
+
+.shape-container code {
+    background: rgba(0, 243, 255, 0.15);
+    border: 1px solid rgba(0, 243, 255, 0.3);
+    color: #88d3ff;
+    font-family: 'Exo 2', sans-serif;
+}
+
+.shape {
+    width: 120px;
+    height: 120px;
+    margin: 0 auto;
+    background: linear-gradient(135deg, #9d4edd 0%, #0066ff 100%);
+    border: 3px solid rgba(0, 243, 255, 0.5);
+    box-shadow: 0 0 20px rgba(157, 78, 221, 0.4);
+    transition: all 0.4s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+.shape:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 30px rgba(157, 78, 221, 0.6);
+}
+
+/* ⭐ FORMAS CON BORDER-RADIUS FUTURISTAS */
+.circle {
+    border-radius: 50%;
+}
+
+.rounded-square {
+    border-radius: 25px;
+}
+
+.top-rounded {
+    border-radius: 60% 60% 0 0;
+    background: linear-gradient(135deg, #00ff87 0%, #0066ff 100%);
+}
+
+.leaf {
+    border-radius: 0 100% 0 100%;
+    background: linear-gradient(135deg, #ff2e63 0%, #ff7e00 100%);
+}
+
+/* =====================================
+   SECCIÓN 5: BOTONES FUTURISTAS
+   ===================================== */
+
+.buttons-demo {
+    display: flex;
+    gap: 1.2rem;
+    flex-wrap: wrap;
+    margin: 1.5rem 0 2.5rem 0;
+}
+
+.btn {
+    padding: 14px 28px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    border-radius: 8px;
+    transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    font-family: 'Orbitron', monospace;
+    letter-spacing: 0.5px;
+    position: relative;
+    overflow: hidden;
+    border: none;
+}
+
+.btn::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.2), transparent);
+    transition: left 0.5s ease;
+}
+
+.btn:hover::before {
+    left: 100%;
+}
+
+/* Botones sólidos futuristas */
+.btn-filled {
+    background: linear-gradient(135deg, #0066ff 0%, #00c9ff 100%);
+    color: white;
+    border: 2px solid #00f3ff;
+    box-shadow: 0 4px 15px rgba(0, 102, 255, 0.4);
+}
+
+.btn-filled:hover {
+    background: linear-gradient(135deg, #0052cc 0%, #0099cc 100%);
+    transform: translateY(-3px) scale(1.05);
+    box-shadow: 0 8px 25px rgba(0, 102, 255, 0.6);
+}
+
+.btn-outline {
+    background: transparent;
+    color: #00ff87;
+    border: 2px solid #00ff87;
+    box-shadow: 0 0 15px rgba(0, 255, 135, 0.3);
+}
+
+.btn-outline:hover {
+    background: rgba(0, 255, 135, 0.1);
+    color: white;
+    transform: translateY(-3px);
+    box-shadow: 0 0 25px rgba(0, 255, 135, 0.5);
+}
+
+.btn-ghost {
+    background: transparent;
+    color: #ff2e63;
+    border: 2px solid transparent;
+    text-shadow: 0 0 10px rgba(255, 46, 99, 0.5);
+}
+
+.btn-ghost:hover {
+    border-color: #ff2e63;
+    background: rgba(255, 46, 99, 0.1);
+    transform: translateY(-3px);
+}
+
+/* Botones con efectos futuristas */
+.btn-border-grow {
+    background: rgba(30, 41, 59, 0.8);
+    color: #9d4edd;
+    border: 2px solid #9d4edd;
+}
+
+.btn-border-grow:hover {
+    border-width: 4px;
+    box-shadow: 0 0 20px rgba(157, 78, 221, 0.6);
+}
+
+.btn-border-spin {
+    background: rgba(30, 41, 59, 0.8);
+    color: #00c9ff;
+    border: 3px dashed #00c9ff;
+    border-radius: 50px;
+}
+
+.btn-border-spin:hover {
+    border-style: solid;
+    transform: rotate(360deg);
+    box-shadow: 0 0 25px rgba(0, 201, 255, 0.5);
+}
+
+.btn-slide-border {
+    background: rgba(30, 41, 59, 0.8);
+    color: #ff7e00;
+    border: none;
+    border-bottom: 3px solid transparent;
+    border-radius: 0;
+}
+
+.btn-slide-border:hover {
+    border-bottom-color: #ff7e00;
+    background: linear-gradient(to bottom, transparent 90%, rgba(255, 126, 0, 0.1) 100%);
+    box-shadow: 0 5px 15px rgba(255, 126, 0, 0.3);
+}
+
+/* =====================================
+   SECCIÓN 6: CARDS FUTURISTAS
+   ===================================== */
+
+.cards-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+}
+
+.card {
+    padding: 2rem;
+    background: rgba(16, 24, 39, 0.9);
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    position: relative;
+    overflow: hidden;
+}
+
+.card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 3px;
+    background: linear-gradient(90deg, #00f3ff, #0066ff);
+}
+
+.card:hover {
+    transform: translateY(-10px) scale(1.02);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.4);
+}
+
+.card h3 {
+    color: #00f3ff;
+    margin: 0 0 1.2rem 0;
+    font-size: 1.3rem;
+    font-family: 'Orbitron', monospace;
+}
+
+.card p {
+    color: #88d3ff;
+    font-size: 0.95rem;
+    margin: 0.4rem 0;
+    font-family: 'Exo 2', sans-serif;
+    font-weight: 300;
+}
+
+/* Estilos de cards futuristas */
+.card-simple {
+    border: 1px solid rgba(0, 243, 255, 0.3);
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+.card-thick {
+    border: 3px solid #0066ff;
+    border-radius: 16px;
+    box-shadow: 0 0 20px rgba(0, 102, 255, 0.3);
+}
+
+.card-accent {
+    border: 1px solid rgba(0, 243, 255, 0.3);
+    border-left: 5px solid #00ff87;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+.card-dashed {
+    border: 2px dashed #9d4edd;
+    border-radius: 14px;
+    box-shadow: 0 0 20px rgba(157, 78, 221, 0.2);
+}
+
+/* =====================================
+   SECCIÓN 7: AVATARES FUTURISTAS
+   ===================================== */
+
+.avatars-demo {
+    display: flex;
+    gap: 3rem;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.avatar-container {
+    text-align: center;
+    transition: transform 0.3s ease;
+}
+
+.avatar-container:hover {
+    transform: translateY(-5px);
+}
+
+.avatar-container p {
+    margin-top: 0.8rem;
+    font-weight: 600;
+    color: #00f3ff;
+    font-family: 'Orbitron', monospace;
+}
+
+.avatar {
+    width: 120px;
+    height: 120px;
+    overflow: hidden;
+    border: 3px solid #00f3ff;
+    box-shadow: 0 0 20px rgba(0, 243, 255, 0.4);
+    transition: all 0.4s ease;
+}
+
+.avatar:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 30px rgba(0, 243, 255, 0.6);
+}
+
+.avatar img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.4s ease;
+}
+
+.avatar:hover img {
+    transform: scale(1.1);
+}
+
+.avatar-circle {
+    border-radius: 50%;
+}
+
+.avatar-rounded {
+    border-radius: 25px;
+}
+
+.avatar-square {
+    border-radius: 0;
+    border: 3px solid #ff2e63;
+    box-shadow: 0 0 20px rgba(255, 46, 99, 0.4);
+}
+
+/* =====================================
+   SECCIÓN 8: EFECTOS AVANZADOS FUTURISTAS
+   ===================================== */
+
+.advanced-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2.5rem;
+}
+
+.advanced-box {
+    padding: 2.5rem;
+    text-align: center;
+    border-radius: 16px;
+    transition: all 0.4s ease;
+    background: rgba(16, 24, 39, 0.9);
+    position: relative;
+    overflow: hidden;
+}
+
+.advanced-box:hover {
+    transform: translateY(-8px);
+}
+
+.advanced-box p {
+    margin: 0.6rem 0;
+    font-family: 'Exo 2', sans-serif;
+    position: relative;
+    z-index: 1;
+}
+
+.advanced-box p:first-child {
+    font-weight: 600;
+    color: #00f3ff;
+    font-family: 'Orbitron', monospace;
+    font-size: 1.1rem;
+}
+
+/* Border con gradiente futurista */
+.gradient-border {
+    background: 
+        linear-gradient(rgba(16, 24, 39, 0.9), rgba(16, 24, 39, 0.9)) padding-box,
+        linear-gradient(135deg, #00f3ff, #0066ff, #9d4edd) border-box;
+    border: 4px solid transparent;
+    box-shadow: 0 0 25px rgba(0, 243, 255, 0.2);
+}
+
+/* Border con glow futurista */
+.glow-border {
+    border: 2px solid #0066ff;
+    box-shadow: 
+        0 0 25px rgba(0, 102, 255, 0.6),
+        inset 0 0 15px rgba(0, 102, 255, 0.2);
+}
+
+.glow-border:hover {
+    box-shadow: 
+        0 0 35px rgba(0, 102, 255, 0.8),
+        inset 0 0 20px rgba(0, 102, 255, 0.3);
+}
+
+/* Border animado futurista */
+.animated-border {
+    border: 3px solid #00ff87;
+    position: relative;
+    animation: border-pulse 2s infinite alternate;
+}
+
+@keyframes border-pulse {
+    0% {
+        box-shadow: 0 0 15px rgba(0, 255, 135, 0.4);
+        border-color: #00ff87;
+    }
+    100% {
+        box-shadow: 0 0 25px rgba(0, 255, 135, 0.8);
+        border-color: #00f3ff;
+    }
+}
+
+.animated-border:hover {
+    animation: none;
+    border-color: #ff2e63;
+    box-shadow: 0 0 30px rgba(255, 46, 99, 0.6);
+}
+
+/* =====================================
+   CÓDIGO DE REFERENCIA FUTURISTA
+   ===================================== */
+
+.code-section {
+    background: rgba(16, 24, 39, 0.95);
+    color: #e0f7ff;
+    border: 1px solid rgba(0, 243, 255, 0.2);
+}
+
+.code-section h2 {
+    color: #00f3ff;
+    text-shadow: 0 0 10px rgba(0, 243, 255, 0.3);
+}
+
+pre {
+    background: #0a0e17;
+    padding: 2rem;
+    border-radius: 12px;
+    overflow-x: auto;
+    font-family: 'Courier New', monospace;
+    line-height: 1.8;
+    border: 1px solid rgba(0, 243, 255, 0.2);
+    box-shadow: 
+        inset 0 0 25px rgba(0, 243, 255, 0.05),
+        0 8px 25px rgba(0, 0, 0, 0.3);
+    margin-top: 1.5rem;
+}
+
+pre code {
+    color: #00ff87;
+    font-size: 1rem;
+    background: none;
+    border: none;
+    padding: 0;
+}
+
+/* =====================================
+   RESPONSIVE FUTURISTA
+   ===================================== */
+
+@media (max-width: 768px) {
+    .container {
+        padding: 0 1rem;
+    }
+    
+    h1 {
+        font-size: 2.2rem;
+    }
+    
+    .demo-section {
+        padding: 1.8rem 1.2rem;
+    }
+    
+    .border-styles-grid,
+    .radius-grid,
+    .cards-grid {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+    }
+    
+    .buttons-demo {
+        flex-direction: column;
+        gap: 1rem;
+    }
+    
+    .btn {
+        width: 100%;
+    }
+    
+    .shapes-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 1.5rem;
+    }
+    
+    .advanced-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* =====================================
+   EFECTOS ESPECIALES
+   ===================================== */
+
+/* Efecto de partículas sutil */
+body::before {
+    content: '';
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: 
+        radial-gradient(circle at 20% 30%, rgba(0, 102, 255, 0.1) 0%, transparent 20%),
+        radial-gradient(circle at 80% 70%, rgba(0, 243, 255, 0.1) 0%, transparent 20%),
+        radial-gradient(circle at 40% 80%, rgba(255, 46, 99, 0.1) 0%, transparent 20%);
+    z-index: -1;
+    pointer-events: none;
+}
+
+/* Efecto de grid holográfico */
+body::after {
+    content: '';
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: 
+        linear-gradient(rgba(0, 243, 255, 0.03) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(0, 243, 255, 0.03) 1px, transparent 1px);
+    background-size: 50px 50px;
+    z-index: -1;
+    pointer-events: none;
+    opacity: 0.3;
+}
+
+/* =====================================
+   PALETA DE COLORES FUTURISTA
+   ===================================== */
+
+/*
+🎨 PALETA DE COLORES:
+
+- Azul neón: #00f3ff
+- Azul eléctrico: #0066ff
+- Azul cian: #00c9ff
+- Verde cibernético: #00ff87
+- Rosa neón: #ff2e63
+- Naranja energía: #ff7e00
+- Amarillo energía: #ffcc00
+- Púrpura holográfico: #9d4edd
+- Fondo oscuro: #0a0e17
+- Fondo secciones: rgba(16, 24, 39, 0.8)
+- Texto principal: #e0f7ff
+- Texto secundario: #88d3ff
+
+🎯 TIPOGRAFÍA:
+- Orbitron: Títulos y elementos destacados
+- Rajdhani: Texto principal
+- Exo 2: Texto secundario y descripciones
+- Courier New: Código y elementos técnicos
+
+✨ EFECTOS:
+- Gradientes en lugar de colores planos
+- Box-shadow con efectos de neón
+- Bordes con transparencias y brillos
+- Transiciones suaves y animaciones
+- Efectos hover transformativos
+- Fondo con patrones holográficos
+*/
